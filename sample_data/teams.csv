@@ -1,0 +1,10 @@
+team_id,team_name,team_abbrev,moves_used,moves_remaining
+1,Grand Slams,SLAM,4,1
+2,Sluggers,SLUG,5,0
+3,Long Balls,LONG,3,2
+4,Rally Caps,CAPS,5,0
+5,Big Flies,FLY,5,0
+6,Power Alleys,ALLEY,5,0
+7,Moonshots,MOON,5,0
+8,Walk-Offs,WALK,5,0
+9,Bat Flips,FLIP,5,0

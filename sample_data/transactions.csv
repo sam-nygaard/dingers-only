@@ -1,0 +1,84 @@
+date,team_id,team_name,team_abbrev,player_id,player_name,transaction_type
+2026-03-27,7,Moonshots,MOON,4686066,Tyler Soderstrom,WAIVER_ADDED
+2026-03-27,9,Bat Flips,FLIP,34995,Trent Grisham,DROPPED
+2026-03-27,9,Bat Flips,FLIP,30193,Freddie Freeman,FA_ADDED
+2026-03-27,9,Bat Flips,FLIP,38309,Will Smith,FA_ADDED
+2026-03-27,9,Bat Flips,FLIP,5016968,Ben Rice,DROPPED
+2026-04-02,5,Big Flies,FLY,5218285,Konnor Griffin,FA_ADDED
+2026-04-02,5,Big Flies,FLY,32150,Trevor Story,DROPPED
+2026-04-03,1,Grand Slams,SLAM,4810190,Drake Baldwin,FA_ADDED
+2026-04-03,1,Grand Slams,SLAM,4917646,Samuel Basallo,DROPPED
+2026-04-03,4,Rally Caps,CAPS,4619649,Chase DeLauter,FA_ADDED
+2026-04-03,4,Rally Caps,CAPS,4917927,Kyle Manzardo,DROPPED
+2026-04-05,4,Rally Caps,CAPS,42402,CJ Abrams,FA_ADDED
+2026-04-09,5,Big Flies,FLY,5080771,Sal Stewart,FA_ADDED
+2026-04-10,7,Moonshots,MOON,4686066,Tyler Soderstrom,DROPPED
+2026-04-10,7,Moonshots,MOON,4684778,Jordan Walker,FA_ADDED
+2026-04-10,7,Moonshots,MOON,32525,Jorge Polanco,DROPPED
+2026-04-10,7,Moonshots,MOON,41773,Brendan Donovan,FA_ADDED
+2026-04-11,6,Power Alleys,ALLEY,42414,Brett Baty,DROPPED
+2026-04-11,6,Power Alleys,ALLEY,33783,Ozzie Albies,FA_ADDED
+2026-04-13,1,Grand Slams,SLAM,39712,Oneil Cruz,FA_ADDED
+2026-04-14,3,Long Balls,LONG,5016968,Ben Rice,FA_ADDED
+2026-04-21,5,Big Flies,FLY,5218285,Konnor Griffin,DROPPED
+2026-04-21,5,Big Flies,FLY,4872685,Colson Montgomery,FA_ADDED
+2026-04-22,-1,,,4997589,Addison Barger,DROPPED
+2026-04-26,-1,,,39712,Oneil Cruz,DROPPED
+2026-04-27,7,Moonshots,MOON,4941056,JJ Wetherholt,FA_ADDED
+2026-04-27,7,Moonshots,MOON,35537,Adolis Garcia,DROPPED
+2026-04-28,4,Rally Caps,CAPS,39712,Oneil Cruz,WAIVER_ADDED
+2026-04-28,4,Rally Caps,CAPS,4619649,Chase DeLauter,DROPPED
+2026-04-29,6,Power Alleys,ALLEY,5080767,Roman Anthony,DROPPED
+2026-04-29,6,Power Alleys,ALLEY,34945,Ian Happ,FA_ADDED
+2026-05-03,2,Sluggers,SLUG,36181,Mickey Moniak,FA_ADDED
+2026-05-06,8,Walk-Offs,WALK,32532,Willson Contreras,DROPPED
+2026-05-06,8,Walk-Offs,WALK,41179,Brice Turang,FA_ADDED
+2026-05-06,8,Walk-Offs,WALK,4987382,Ceddanne Rafaela,DROPPED
+2026-05-06,8,Walk-Offs,WALK,32532,Willson Contreras,FA_ADDED
+2026-05-08,2,Sluggers,SLUG,33804,Gleyber Torres,DROPPED
+2026-05-08,2,Sluggers,SLUG,4987382,Ceddanne Rafaela,WAIVER_ADDED
+2026-05-12,-1,,,32129,Francisco Lindor,DROPPED
+2026-05-19,5,Big Flies,FLY,4345620,Dillon Dingler,FA_ADDED
+2026-05-19,5,Big Flies,FLY,5132014,Agustin Ramirez,DROPPED
+2026-05-20,-1,,,31283,Christian Yelich,DROPPED
+2026-05-20,3,Long Balls,LONG,31606,Xander Bogaerts,FA_ADDED
+2026-05-29,4,Rally Caps,CAPS,32078,George Springer,DROPPED
+2026-05-29,4,Rally Caps,CAPS,42468,Andy Pages,FA_ADDED
+2026-05-31,2,Sluggers,SLUG,42470,Michael Harris II,FA_ADDED
+2026-05-31,2,Sluggers,SLUG,33377,Teoscar Hernandez,DROPPED
+2026-06-05,8,Walk-Offs,WALK,39895,William Contreras,DROPPED
+2026-06-05,8,Walk-Offs,WALK,4725251,Liam Hicks,FA_ADDED
+2026-06-14,8,Walk-Offs,WALK,42453,Miguel Vargas,FA_ADDED
+2026-06-29,9,Bat Flips,FLIP,4917646,Samuel Basallo,FA_ADDED
+2026-06-30,8,Walk-Offs,WALK,35066,Josh Naylor,DROPPED
+2026-06-30,8,Walk-Offs,WALK,32532,Willson Contreras,FA_ADDED
+2026-07-01,1,Grand Slams,SLAM,4917869,Jackson Chourio,FA_ADDED
+2026-07-01,1,Grand Slams,SLAM,40926,Brent Rooker,DROPPED
+2026-07-02,2,Sluggers,SLUG,34923,Taylor Ward,DROPPED
+2026-07-02,2,Sluggers,SLUG,4301949,Casey Schmitt,FA_ADDED
+2026-07-19,6,Power Alleys,ALLEY,35183,Ryan O'Hearn,FA_ADDED
+2026-07-25,9,Bat Flips,FLIP,40459,Luis Garcia Jr.,FA_ADDED
+2026-07-25,9,Bat Flips,FLIP,41174,Nolan Gorman,DROPPED
+2026-07-26,7,Moonshots,MOON,41773,Brendan Donovan,DROPPED
+2026-07-26,7,Moonshots,MOON,39895,William Contreras,FA_ADDED
+2026-07-27,1,Grand Slams,SLAM,42796,Kyle Stowers,FA_ADDED
+2026-07-31,-1,,,4301949,Casey Schmitt,DROPPED
+2026-08-05,-1,,,32801,Jose Ramirez,DROPPED
+2026-08-05,8,Walk-Offs,WALK,4345070,Alec Burleson,FA_ADDED
+2026-08-11,-1,,,4109109,Vinnie Pasquantino,DROPPED
+2026-08-11,2,Sluggers,SLUG,4686066,Tyler Soderstrom,FA_ADDED
+2026-08-14,5,Big Flies,FLY,41295,Griffin Conine,FA_ADDED
+2026-08-16,6,Power Alleys,ALLEY,4872691,Jackson Merrill,FA_ADDED
+2026-08-16,6,Power Alleys,ALLEY,35183,Ryan O'Hearn,DROPPED
+2026-08-16,6,Power Alleys,ALLEY,35002,Vladimir Guerrero Jr.,DROPPED
+2026-08-16,6,Power Alleys,ALLEY,33481,Yandy Diaz,FA_ADDED
+2026-08-20,3,Long Balls,LONG,41292,Cal Raleigh,DROPPED
+2026-08-20,3,Long Balls,LONG,33303,Max Muncy,FA_ADDED
+2026-08-22,-1,,,30583,Giancarlo Stanton,DROPPED
+2026-08-22,4,Rally Caps,CAPS,4990055,Wilyer Abreu,FA_ADDED
+2026-08-22,4,Rally Caps,CAPS,42468,Andy Pages,DROPPED
+2026-08-28,-1,,,4686066,Tyler Soderstrom,DROPPED
+2026-09-01,9,Bat Flips,FLIP,35013,Jake Bauers,FA_ADDED
+2026-09-01,9,Bat Flips,FLIP,38309,Will Smith,DROPPED
+2026-09-07,-1,,,41044,Julio Rodriguez,DROPPED
+2026-09-11,-1,,,34967,Kyle Tucker,DROPPED

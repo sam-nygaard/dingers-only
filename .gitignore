@@ -1,0 +1,13 @@
+# Real league data and logins stay on my computer
+data/
+credentials.json
+
+# Workbooks point at local files and hold the real team names
+*.twb
+*.twbx
+*.hyper
+
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
