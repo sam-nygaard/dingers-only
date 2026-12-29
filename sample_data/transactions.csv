@@ -16,8 +16,8 @@ date,team_id,team_name,team_abbrev,player_id,player_name,transaction_type
 2026-04-10,7,Moonshots,MOON,4684778,Jordan Walker,FA_ADDED
 2026-04-10,7,Moonshots,MOON,32525,Jorge Polanco,DROPPED
 2026-04-10,7,Moonshots,MOON,41773,Brendan Donovan,FA_ADDED
-2026-04-11,6,Power Alleys,ALLEY,42414,Brett Baty,DROPPED
-2026-04-11,6,Power Alleys,ALLEY,33783,Ozzie Albies,FA_ADDED
+2026-04-11,6,Power Alleys,ALLY,42414,Brett Baty,DROPPED
+2026-04-11,6,Power Alleys,ALLY,33783,Ozzie Albies,FA_ADDED
 2026-04-13,1,Grand Slams,SLAM,39712,Oneil Cruz,FA_ADDED
 2026-04-14,3,Long Balls,LONG,5016968,Ben Rice,FA_ADDED
 2026-04-21,5,Big Flies,FLY,5218285,Konnor Griffin,DROPPED
@@ -28,8 +28,8 @@ date,team_id,team_name,team_abbrev,player_id,player_name,transaction_type
 2026-04-27,7,Moonshots,MOON,35537,Adolis Garcia,DROPPED
 2026-04-28,4,Rally Caps,CAPS,39712,Oneil Cruz,WAIVER_ADDED
 2026-04-28,4,Rally Caps,CAPS,4619649,Chase DeLauter,DROPPED
-2026-04-29,6,Power Alleys,ALLEY,5080767,Roman Anthony,DROPPED
-2026-04-29,6,Power Alleys,ALLEY,34945,Ian Happ,FA_ADDED
+2026-04-29,6,Power Alleys,ALLY,5080767,Roman Anthony,DROPPED
+2026-04-29,6,Power Alleys,ALLY,34945,Ian Happ,FA_ADDED
 2026-05-03,2,Sluggers,SLUG,36181,Mickey Moniak,FA_ADDED
 2026-05-06,8,Walk-Offs,WALK,32532,Willson Contreras,DROPPED
 2026-05-06,8,Walk-Offs,WALK,41179,Brice Turang,FA_ADDED
@@ -56,7 +56,7 @@ date,team_id,team_name,team_abbrev,player_id,player_name,transaction_type
 2026-07-01,1,Grand Slams,SLAM,40926,Brent Rooker,DROPPED
 2026-07-02,2,Sluggers,SLUG,34923,Taylor Ward,DROPPED
 2026-07-02,2,Sluggers,SLUG,4301949,Casey Schmitt,FA_ADDED
-2026-07-19,6,Power Alleys,ALLEY,35183,Ryan O'Hearn,FA_ADDED
+2026-07-19,6,Power Alleys,ALLY,35183,Ryan O'Hearn,FA_ADDED
 2026-07-25,9,Bat Flips,FLIP,40459,Luis Garcia Jr.,FA_ADDED
 2026-07-25,9,Bat Flips,FLIP,41174,Nolan Gorman,DROPPED
 2026-07-26,7,Moonshots,MOON,41773,Brendan Donovan,DROPPED
@@ -68,10 +68,10 @@ date,team_id,team_name,team_abbrev,player_id,player_name,transaction_type
 2026-08-11,-1,,,4109109,Vinnie Pasquantino,DROPPED
 2026-08-11,2,Sluggers,SLUG,4686066,Tyler Soderstrom,FA_ADDED
 2026-08-14,5,Big Flies,FLY,41295,Griffin Conine,FA_ADDED
-2026-08-16,6,Power Alleys,ALLEY,4872691,Jackson Merrill,FA_ADDED
-2026-08-16,6,Power Alleys,ALLEY,35183,Ryan O'Hearn,DROPPED
-2026-08-16,6,Power Alleys,ALLEY,35002,Vladimir Guerrero Jr.,DROPPED
-2026-08-16,6,Power Alleys,ALLEY,33481,Yandy Diaz,FA_ADDED
+2026-08-16,6,Power Alleys,ALLY,4872691,Jackson Merrill,FA_ADDED
+2026-08-16,6,Power Alleys,ALLY,35183,Ryan O'Hearn,DROPPED
+2026-08-16,6,Power Alleys,ALLY,35002,Vladimir Guerrero Jr.,DROPPED
+2026-08-16,6,Power Alleys,ALLY,33481,Yandy Diaz,FA_ADDED
 2026-08-20,3,Long Balls,LONG,41292,Cal Raleigh,DROPPED
 2026-08-20,3,Long Balls,LONG,33303,Max Muncy,FA_ADDED
 2026-08-22,-1,,,30583,Giancarlo Stanton,DROPPED
