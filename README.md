@@ -2,6 +2,8 @@
 
 **A daily dashboard for my home-run-only fantasy baseball league, 2026 season**
 
+**[See the dashboard on Tableau Public](https://public.tableau.com/app/profile/samson.nygaard4645/viz/DingersOnlyAHome-Run-OnlyFantasyBaseballLeague/DingersOnlyDailyDash)**
+
 I'm the commissioner of a fantasy baseball league called Dingers Only, where the only stat that counts is home runs. The team with the most at the end of the season wins.
 
 It's meant to be a casual league. Each team gets five roster moves for the whole year, mostly to cover injuries, so nobody has to watch free agency or churn their roster every morning. You draft your guys and root for dingers.
